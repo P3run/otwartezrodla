@@ -1698,6 +1698,11 @@
               "url": "http://demografia.stat.gov.pl/bazademografia/"
             },
             {
+              "name": "PolandRent - datowane statystyki ofertowych cen najmu",
+              "type": "url",
+              "url": "https://polandrent.com/rent-index"
+            },
+            {
               "name": "Polskie Badania Czytelnictwa",
               "type": "url",
               "url": "https://www.pbc.pl/"
